@@ -25,7 +25,7 @@
 ## 安装
 
 ```bash
-git clone https://github.com/<you>/pulsecam.git
+git clone https://github.com/qdljywz/pulsecam.git
 cd pulsecam
 
 python -m venv .venv
