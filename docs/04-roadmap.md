@@ -8,4 +8,3 @@
 4. **工程**：SQI 更可读、会话日志、离线批处理评测脚本  
 5. **表达**：保持 NOTICE 边界——演示层（情绪/注视）与临床声明分开  
 
-自学顺序仍建议：先读 [rppg-training-study.html](rppg-training-study.html)，再动手改训练代码。
