@@ -11,7 +11,7 @@
 - 桌面 OpenCV HUD：实时心率 / SQI / BVP
 - **Web UI（React）**：浏览器监控台 + 情绪面板
 - 情绪层：规则启发式（默认可用）+ 可选 LLM 文案增强
-- Know-how 文档：推理链路、指标、训练自学页（含 FacePhys 深读）
+- Know-how 文档：推理链路、指标
 
 第三方推理依赖与权属见 [NOTICE.md](NOTICE.md)。
 
@@ -87,7 +87,6 @@ OPENAI_API_KEY=sk-...
 
 | 文档 | 内容 |
 |------|------|
-| [docs/rppg-training-study.html](docs/rppg-training-study.html) | **自学主页**（术语、自检、面试、FacePhys 训练深读） |
 | [docs/01-rppg-pipeline.md](docs/01-rppg-pipeline.md) | rPPG 推理链路 |
 | [docs/02-metrics.md](docs/02-metrics.md) | MAE / RMSE / 协议 |
 | [docs/03-training-deep-dive.md](docs/03-training-deep-dive.md) | 训练要点摘要 |
