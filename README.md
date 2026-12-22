@@ -89,7 +89,6 @@ OPENAI_API_KEY=sk-...
 |------|------|
 | [docs/01-rppg-pipeline.md](docs/01-rppg-pipeline.md) | rPPG 推理链路 |
 | [docs/02-metrics.md](docs/02-metrics.md) | MAE / RMSE / 协议 |
-| [docs/03-training-deep-dive.md](docs/03-training-deep-dive.md) | 训练要点摘要 |
 | [docs/04-roadmap.md](docs/04-roadmap.md) | 后续路线 |
 
 ## 开源说明
